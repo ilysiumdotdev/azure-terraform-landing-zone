@@ -2,7 +2,7 @@ name: "alz_custom"
 
 management_groups:
   - id: "alz"
-    display_name: "Azure Landing Zones"
+    display_name: "Ilysium"
     archetypes:
       - "root_custom"
     exists: true
