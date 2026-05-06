@@ -13,14 +13,14 @@ management_groups:
     archetypes:
       - platform_custom
     exists: false
-    parent_id: alz
+    parent_id: ilysium
 
   - id: landing_zones
     display_name: Landing Zones
     archetypes:
       - landing_zones_custom
     exists: false
-    parent_id: alz
+    parent_id: ilysium
 
   - id: internal
     display_name: Internal
@@ -41,7 +41,7 @@ management_groups:
     archetypes:
       - sandbox_custom
     exists: false
-    parent_id: alz
+    parent_id: ilysium
 
   - id: security
     display_name: Security
@@ -76,4 +76,4 @@ management_groups:
     archetypes:
       - decommissioned_custom
     exists: false
-    parent_id: alz
+    parent_id: ilysium

@@ -21,8 +21,6 @@ locals {
   }
   hub_and_spoke_networks_settings = merge(module.config.outputs.hub_and_spoke_networks_settings, local.resource_groups)
   hub_virtual_networks            = (merge({ vnets = module.config.outputs.hub_virtual_networks }, local.resource_groups)).vnets
-  virtual_wan_settings            = merge(module.config.outputs.virtual_wan_settings, local.resource_groups)
-  virtual_hubs                    = (merge({ vhubs = module.config.outputs.virtual_hubs }, local.resource_groups)).vhubs
 }
 
 locals {
