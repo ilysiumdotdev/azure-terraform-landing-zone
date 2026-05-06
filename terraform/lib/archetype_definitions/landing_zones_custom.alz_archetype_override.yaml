@@ -3,8 +3,8 @@ name: landing_zones_custom
 policy_assignments_to_add: []
 policy_assignments_to_remove: [
   Deploy-MDFC-DefSQL-AMA,
-  Deploy-SQL-Threat
-  Deploy-VM-Backup
+  Deploy-SQL-Threat,
+  Deploy-VM-Backup,
   Deploy-VM-ChangeTrack,
   Deploy-VM-Monitoring,
   Deploy-vmArc-ChangeTrack,
