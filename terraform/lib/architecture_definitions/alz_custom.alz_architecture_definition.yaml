@@ -1,86 +1,79 @@
-name: "alz_custom"
+name: alz_custom
 
 management_groups:
-  - id: "alz"
-    display_name: "Ilysium"
+  - id: ilysium
+    display_name: Ilysium
     archetypes:
-      - "root_custom"
+      - root_custom
     exists: true
     parent_id: null
 
-  - id: "platform"
-    display_name: "Platform"
+  - id: platform
+    display_name: Platform
     archetypes:
-      - "platform_custom"
+      - platform_custom
     exists: false
-    parent_id: "alz"
+    parent_id: alz
 
-  - id: "landingzones"
-    display_name: "Landing Zones"
+  - id: landing_zones
+    display_name: Landing Zones
     archetypes:
-      - "landing_zones_custom"
+      - landing_zones_custom
     exists: false
-    parent_id: "alz"
+    parent_id: alz
 
-  - id: "internal"
-    display_name: "Internal"
+  - id: internal
+    display_name: Internal
     archetypes:
-      - "internal_custom"
+      - internal_custom
     exists: false
-    parent_id: "landingzones"
+    parent_id: landing_zones
 
-  - id: "external"
-    display_name: "External"
+  - id: external
+    display_name: External
     archetypes:
-      - "external_custom"
+      - external_custom
     exists: false
-    parent_id: "landingzones"
+    parent_id: landing_zones
 
-  - id: "local"
-    display_name: "Local"
+  - id: sandbox
+    display_name: Sandbox
     archetypes:
-      - "local_custom"
+      - sandbox_custom
     exists: false
-    parent_id: "landingzones"
+    parent_id: alz
 
-  - id: "sandbox"
-    display_name: "Sandbox"
+  - id: security
+    display_name: Security
     archetypes:
-      - "sandbox_custom"
+      - security_custom
     exists: false
-    parent_id: "alz"
+    parent_id: platform
 
-  - id: "security"
-    display_name: "Security"
+  - id: management
+    display_name: Management
     archetypes:
-      - "security_custom"
+      - management_custom
     exists: false
-    parent_id: "platform"
+    parent_id: platform
 
-  - id: "management"
-    display_name: "Management"
+  - id: connectivity
+    display_name: Connectivity
     archetypes:
-      - "management_custom"
+      - connectivity_custom
     exists: false
-    parent_id: "platform"
+    parent_id: platform
 
-  - id: "connectivity"
-    display_name: "Connectivity"
+  - id: identity
+    display_name: Identity
     archetypes:
-      - "connectivity_custom"
+      - identity_custom
     exists: false
-    parent_id: "platform"
+    parent_id: platform
 
-  - id: "identity"
-    display_name: "Identity"
+  - id: decommissioned
+    display_name: Decommissioned
     archetypes:
-      - "identity_custom"
+      - decommissioned_custom
     exists: false
-    parent_id: "platform"
-
-  - id: "decommissioned"
-    display_name: "Decommissioned"
-    archetypes:
-      - "decommissioned_custom"
-    exists: false
-    parent_id: "alz"
+    parent_id: alz

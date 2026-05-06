@@ -18,6 +18,9 @@ terraform {
       version = "~> 2.5"
     }
   }
+  backend "azurerm" {
+    use_azuread_auth = true
+  }
 }
 
 provider "alz" {
