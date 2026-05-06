@@ -1,5 +1,5 @@
-base_archetype: corp
-name: corp_custom
+base_archetype: internal
+name: internal_custom
 policy_assignments_to_add: []
 policy_assignments_to_remove: [
 # To remove the private DNS zones policy for private endpoints
