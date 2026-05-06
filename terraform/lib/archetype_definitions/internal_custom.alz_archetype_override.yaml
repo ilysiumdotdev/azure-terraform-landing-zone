@@ -1,4 +1,4 @@
-base_archetype: internal
+base_archetype: corp
 name: internal_custom
 policy_assignments_to_add: []
 policy_assignments_to_remove: [

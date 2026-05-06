@@ -1,4 +1,4 @@
-base_archetype: external
+base_archetype: online
 name: external_custom
 policy_assignments_to_add: []
 policy_assignments_to_remove: []
