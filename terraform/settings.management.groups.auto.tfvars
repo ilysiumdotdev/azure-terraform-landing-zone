@@ -55,8 +55,13 @@ management_group_settings = {
     # }
   }
   policy_assignments_to_modify = {
-    alz = {
+    ilysium = {
       policy_assignments = {
+        Deny-AppGW-Without-WAF = {
+          paramters = {
+            effect = "Disabled"
+          }
+        }
         Deploy-MDFC-Config-H224 = {
           parameters = {
             enableAscForServers                         = "Disabled"
@@ -71,6 +76,25 @@ management_group_settings = {
             enableAscForOssDb                           = "Disabled"
             enableAscForCosmosDbs                       = "Disabled"
             enableAscForCspm                            = "Disabled"
+          }
+        }
+      }
+    }
+
+    platform = {
+      policy_assignments = {
+        Enforce-Subnet-Private = {
+          parameters = {
+            effect = "Deny"
+          }
+        }
+      }
+    }
+    landing_zones = {
+      policy_assignments = {
+        Enforce-Subnet-Private = {
+          parameters = {
+            effect = "Deny"
           }
         }
       }

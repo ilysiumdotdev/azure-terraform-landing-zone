@@ -54,8 +54,8 @@ custom_replacements = {
     primary_virtual_network_gateway_express_route_enabled                = false
     primary_virtual_network_gateway_express_route_hobo_public_ip_enabled = false
     primary_virtual_network_gateway_vpn_enabled                          = false
-    primary_private_dns_zones_enabled                                    = false
-    primary_private_dns_auto_registration_zone_enabled                   = false
+    primary_private_dns_zones_enabled                                    = true
+    primary_private_dns_auto_registration_zone_enabled                   = true
     primary_private_dns_resolver_enabled                                 = false
     primary_bastion_enabled                                              = false
 
@@ -66,10 +66,82 @@ custom_replacements = {
     secondary_virtual_network_gateway_express_route_enabled                = false
     secondary_virtual_network_gateway_express_route_hobo_public_ip_enabled = false
     secondary_virtual_network_gateway_vpn_enabled                          = false
-    secondary_private_dns_zones_enabled                                    = false
-    secondary_private_dns_auto_registration_zone_enabled                   = false
+    secondary_private_dns_zones_enabled                                    = true
+    secondary_private_dns_auto_registration_zone_enabled                   = true
     secondary_private_dns_resolver_enabled                                 = false
     secondary_bastion_enabled                                              = false
+
+    # Private Link Excluded DNS zones
+    private_link_excluded_zones = [
+      "privatelink.cognitiveservices.azure.com",
+      "privatelink.openai.azure.com",
+      "privatelink.services.ai.azure.com",
+      "privatelink.azure-api.net",
+      "privatelink.guestconfiguration.azure.com",
+      "privatelink.his.arc.azure.com",
+      "privatelink.dp.kubernetesconfiguration.azure.com",
+      "privatelink.attest.azure.net",
+      "privatelink.azure-automation.net",
+      "privatelink.wvd.microsoft.com",
+      "privatelink-global.wvd.microsoft.com",
+      "privatelink.batch.azure.com",
+      "privatelink.directline.botframework.com",
+      "privatelink.token.botframework.com",
+      "privatelink.{regionName}.azurecontainerapps.io",
+      "privatelink.analytics.cosmos.azure.com",
+      "privatelink.cassandra.cosmos.azure.com",
+      "privatelink.gremlin.cosmos.azure.com",
+      "privatelink.mongo.cosmos.azure.com",
+      "privatelink.mongocluster.cosmos.azure.com",
+      "privatelink.postgres.cosmos.azure.com",
+      "privatelink.documents.azure.com",
+      "privatelink.table.cosmos.azure.com",
+      "privatelink.{regionName}.kusto.windows.net",
+      "privatelink.datafactory.azure.net",
+      "privatelink.adf.azure.com",
+      "privatelink.dfs.core.windows.net",
+      "privatelink.azuredatabricks.net",
+      "privatelink.digitaltwins.azure.net",
+      "privatelink.ts.eventgrid.azure.net",
+      "privatelink.fabric.microsoft.com",
+      "privatelink.afs.azure.net",
+      "privatelink.grafana.azure.com",
+      "privatelink.azurehdinsight.net",
+      "privatelink.azurehealthcareapis.com",
+      "privatelink.dicom.azurehealthcareapis.com",
+      "privatelink.azureiotcentral.com",
+      "privatelink.azure-devices.net",
+      "privatelink.azure-devices-provisioning.net",
+      "privatelink.api.adu.microsoft.com",
+      "privatelink.managedhsm.azure.net",
+      "privatelink.{regionName}.prometheus.monitor.azure.com",
+      "privatelink.redis.azure.net",
+      "privatelink.mariadb.database.azure.com",
+      "privatelink.media.azure.net",
+      "privatelink.prod.migration.windowsazure.com",
+      "privatelink.api.azureml.ms",
+      "privatelink.notebooks.azure.net",
+      "privatelink.mysql.database.azure.com",
+      "privatelink.postgres.database.azure.com",
+      "privatelink.pbidedicated.windows.net",
+      "privatelink.tip1.powerquery.microsoft.com",
+      "privatelink.analysis.windows.net",
+      "privatelink.purview.azure.com",
+      "privatelink.purview-service.microsoft.com",
+      "privatelink.purviewstudio.azure.com",
+      "privatelink.redis.cache.windows.net",
+      "privatelink.redisenterprise.cache.azure.net",
+      "privatelink.search.windows.net",
+      "privatelink.service.signalr.net",
+      "privatelink.siterecovery.windowsazure.com",
+      "privatelink.database.windows.net",
+      "privatelink.azurestaticapps.net",
+      "privatelink.file.core.windows.net",
+      "privatelink.azuresynapse.net",
+      "privatelink.dev.azuresynapse.net",
+      "privatelink.sql.azuresynapse.net",
+      "privatelink.webpubsub.azure.com"
+    ]
 
     # Resource group names
     management_resource_group_name                 = "rg-management-$${starter_location_01}"
@@ -123,10 +195,10 @@ custom_replacements = {
     secondary_bastion_host_public_ip_name                          = "pip-bastion-hub-$${starter_location_02}"
 
     # Private DNS Zones primary
-    primary_auto_registration_zone_name = "$${starter_location_01}.azure.local"
+    primary_auto_registration_zone_name = "$${starter_location_01}.azure.ilysium.cloud"
 
     # Private DNS Zones secondary
-    secondary_auto_registration_zone_name = "$${starter_location_02}.azure.local"
+    secondary_auto_registration_zone_name = "$${starter_location_02}.azure.ilysium.cloud"
 
     # IP Ranges Primary
     # Regional Address Space: 10.80.0.0/16
