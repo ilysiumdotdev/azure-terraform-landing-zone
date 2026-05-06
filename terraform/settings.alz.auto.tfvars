@@ -147,9 +147,6 @@ custom_replacements = {
     secondary_bastion_subnet_address_prefix              = "10.60.0.64/26"
     secondary_gateway_subnet_address_prefix              = "10.60.0.128/27"
     secondary_private_dns_resolver_subnet_address_prefix = "10.60.0.160/28"
-
-    # Management resource configuration
-    log_analytics_workspace_retention_in_days = 14
   }
 
   /*
