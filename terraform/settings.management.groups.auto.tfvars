@@ -55,27 +55,6 @@ management_group_settings = {
     # }
   }
   policy_assignments_to_modify = {
-    ilysium = {
-      policy_assignments = {
-        Deploy-MDFC-Config-H224 = {
-          parameters = {
-            enableAscForServers                         = "Disabled"
-            enableAscForServersVulnerabilityAssessments = "Disabled"
-            enableAscForSql                             = "Disabled"
-            enableAscForAppServices                     = "Disabled"
-            enableAscForStorage                         = "Disabled"
-            enableAscForContainers                      = "Disabled"
-            enableAscForKeyVault                        = "Disabled"
-            enableAscForSqlOnVm                         = "Disabled"
-            enableAscForArm                             = "Disabled"
-            enableAscForOssDb                           = "Disabled"
-            enableAscForCosmosDbs                       = "Disabled"
-            enableAscForCspm                            = "Disabled"
-          }
-        }
-      }
-    }
-
     platform = {
       policy_assignments = {
         Enforce-Subnet-Private = {

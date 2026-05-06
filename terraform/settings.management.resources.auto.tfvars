@@ -6,7 +6,6 @@ management_resource_settings = {
   enabled                                   = true
   location                                  = "$${starter_location_01}"
   log_analytics_workspace_name              = "$${log_analytics_workspace_name}"
-  log_analytics_workspace_retention_in_days = 14
   resource_group_name                       = "$${management_resource_group_name}"
   user_assigned_managed_identities = {
     ama = {
