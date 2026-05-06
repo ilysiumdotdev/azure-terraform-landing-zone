@@ -57,11 +57,6 @@ management_group_settings = {
   policy_assignments_to_modify = {
     ilysium = {
       policy_assignments = {
-        Deny-AppGW-Without-WAF = {
-          paramters = {
-            effect = "Disabled"
-          }
-        }
         Deploy-MDFC-Config-H224 = {
           parameters = {
             enableAscForServers                         = "Disabled"
