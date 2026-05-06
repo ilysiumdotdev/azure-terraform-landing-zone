@@ -19,9 +19,9 @@ jobs:
             contents: read
 
         defaults:
-          run:
-            working-directory: terraform
-        
+            run:
+                working-directory: terraform
+
         env:
             ARM_USE_OIDC: true
             ARM_CLIENT_ID: ${{ vars.ARM_CLIENT_ID }}
