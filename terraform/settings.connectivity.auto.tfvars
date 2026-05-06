@@ -121,77 +121,36 @@ hub_virtual_networks = {
     }
     private_dns_zones = {
       parent_id = "$${dns_resource_group_id}"
-          # Private Link Excluded DNS zones
-    private_link_excluded_zones = [
-        "privatelink.cognitiveservices.azure.com",
-        "privatelink.openai.azure.com",
-        "privatelink.services.ai.azure.com",
-        "privatelink.azure-api.net",
-        "privatelink.guestconfiguration.azure.com",
-        "privatelink.his.arc.azure.com",
-        "privatelink.dp.kubernetesconfiguration.azure.com",
-        "privatelink.attest.azure.net",
-        "privatelink.azure-automation.net",
-        "privatelink.wvd.microsoft.com",
-        "privatelink-global.wvd.microsoft.com",
-        "privatelink.batch.azure.com",
-        "privatelink.directline.botframework.com",
-        "privatelink.token.botframework.com",
-        "privatelink.{regionName}.azurecontainerapps.io",
-        "privatelink.analytics.cosmos.azure.com",
-        "privatelink.cassandra.cosmos.azure.com",
-        "privatelink.gremlin.cosmos.azure.com",
-        "privatelink.mongo.cosmos.azure.com",
-        "privatelink.mongocluster.cosmos.azure.com",
-        "privatelink.postgres.cosmos.azure.com",
-        "privatelink.documents.azure.com",
-        "privatelink.table.cosmos.azure.com",
-        "privatelink.{regionName}.kusto.windows.net",
-        "privatelink.datafactory.azure.net",
-        "privatelink.adf.azure.com",
-        "privatelink.dfs.core.windows.net",
-        "privatelink.azuredatabricks.net",
-        "privatelink.digitaltwins.azure.net",
-        "privatelink.ts.eventgrid.azure.net",
-        "privatelink.fabric.microsoft.com",
-        "privatelink.afs.azure.net",
-        "privatelink.grafana.azure.com",
-        "privatelink.azurehdinsight.net",
-        "privatelink.azurehealthcareapis.com",
-        "privatelink.dicom.azurehealthcareapis.com",
-        "privatelink.azureiotcentral.com",
-        "privatelink.azure-devices.net",
-        "privatelink.azure-devices-provisioning.net",
-        "privatelink.api.adu.microsoft.com",
-        "privatelink.managedhsm.azure.net",
-        "privatelink.{regionName}.prometheus.monitor.azure.com",
-        "privatelink.redis.azure.net",
-        "privatelink.mariadb.database.azure.com",
-        "privatelink.media.azure.net",
-        "privatelink.prod.migration.windowsazure.com",
-        "privatelink.api.azureml.ms",
-        "privatelink.notebooks.azure.net",
-        "privatelink.mysql.database.azure.com",
-        "privatelink.postgres.database.azure.com",
-        "privatelink.pbidedicated.windows.net",
-        "privatelink.tip1.powerquery.microsoft.com",
-        "privatelink.analysis.windows.net",
-        "privatelink.purview.azure.com",
-        "privatelink.purview-service.microsoft.com",
-        "privatelink.purviewstudio.azure.com",
-        "privatelink.redis.cache.windows.net",
-        "privatelink.redisenterprise.cache.azure.net",
-        "privatelink.search.windows.net",
-        "privatelink.service.signalr.net",
-        "privatelink.siterecovery.windowsazure.com",
-        "privatelink.database.windows.net",
-        "privatelink.azurestaticapps.net",
-        "privatelink.file.core.windows.net",
-        "privatelink.azuresynapse.net",
-        "privatelink.dev.azuresynapse.net",
-        "privatelink.sql.azuresynapse.net",
-        "privatelink.webpubsub.azure.com"
-      ]
+      private_link_private_dns_zones = {
+          "azure_app_service": {
+            "zone_name": "privatelink.azurewebsites.net"
+          },
+          "azure_automation": {
+            "zone_name": "privatelink.azure-automation.net"
+          },
+          "azure_event_grid": {
+            "zone_name": "privatelink.eventgrid.azure.net"
+          },
+          "azure_key_vault": {
+            "zone_name": "privatelink.vaultcore.azure.net"
+          },
+          "azure_log_analytics": {
+            "zone_name": "privatelink.oms.opinsights.azure.com"
+          },
+          "azure_log_analytics_data": {
+            "zone_name": "privatelink.ods.opinsights.azure.com"
+          },
+          "azure_service_hub": {
+            "zone_name": "privatelink.servicebus.windows.net"
+          },
+          "azure_storage_blob": {
+            "zone_name": "privatelink.blob.core.windows.net"
+          },
+          "azure_storage_queue": {
+            "zone_name": "privatelink.queue.core.windows.net"
+          },
+
+      }
       private_link_private_dns_zones_regex_filter = {
         enabled = false
       }
@@ -282,76 +241,36 @@ hub_virtual_networks = {
     private_dns_zones = {
       parent_id = "$${dns_resource_group_id}"
           # Private Link Excluded DNS zones
-    private_link_excluded_zones = [
-        "privatelink.cognitiveservices.azure.com",
-        "privatelink.openai.azure.com",
-        "privatelink.services.ai.azure.com",
-        "privatelink.azure-api.net",
-        "privatelink.guestconfiguration.azure.com",
-        "privatelink.his.arc.azure.com",
-        "privatelink.dp.kubernetesconfiguration.azure.com",
-        "privatelink.attest.azure.net",
-        "privatelink.azure-automation.net",
-        "privatelink.wvd.microsoft.com",
-        "privatelink-global.wvd.microsoft.com",
-        "privatelink.batch.azure.com",
-        "privatelink.directline.botframework.com",
-        "privatelink.token.botframework.com",
-        "privatelink.{regionName}.azurecontainerapps.io",
-        "privatelink.analytics.cosmos.azure.com",
-        "privatelink.cassandra.cosmos.azure.com",
-        "privatelink.gremlin.cosmos.azure.com",
-        "privatelink.mongo.cosmos.azure.com",
-        "privatelink.mongocluster.cosmos.azure.com",
-        "privatelink.postgres.cosmos.azure.com",
-        "privatelink.documents.azure.com",
-        "privatelink.table.cosmos.azure.com",
-        "privatelink.{regionName}.kusto.windows.net",
-        "privatelink.datafactory.azure.net",
-        "privatelink.adf.azure.com",
-        "privatelink.dfs.core.windows.net",
-        "privatelink.azuredatabricks.net",
-        "privatelink.digitaltwins.azure.net",
-        "privatelink.ts.eventgrid.azure.net",
-        "privatelink.fabric.microsoft.com",
-        "privatelink.afs.azure.net",
-        "privatelink.grafana.azure.com",
-        "privatelink.azurehdinsight.net",
-        "privatelink.azurehealthcareapis.com",
-        "privatelink.dicom.azurehealthcareapis.com",
-        "privatelink.azureiotcentral.com",
-        "privatelink.azure-devices.net",
-        "privatelink.azure-devices-provisioning.net",
-        "privatelink.api.adu.microsoft.com",
-        "privatelink.managedhsm.azure.net",
-        "privatelink.{regionName}.prometheus.monitor.azure.com",
-        "privatelink.redis.azure.net",
-        "privatelink.mariadb.database.azure.com",
-        "privatelink.media.azure.net",
-        "privatelink.prod.migration.windowsazure.com",
-        "privatelink.api.azureml.ms",
-        "privatelink.notebooks.azure.net",
-        "privatelink.mysql.database.azure.com",
-        "privatelink.postgres.database.azure.com",
-        "privatelink.pbidedicated.windows.net",
-        "privatelink.tip1.powerquery.microsoft.com",
-        "privatelink.analysis.windows.net",
-        "privatelink.purview.azure.com",
-        "privatelink.purview-service.microsoft.com",
-        "privatelink.purviewstudio.azure.com",
-        "privatelink.redis.cache.windows.net",
-        "privatelink.redisenterprise.cache.azure.net",
-        "privatelink.search.windows.net",
-        "privatelink.service.signalr.net",
-        "privatelink.siterecovery.windowsazure.com",
-        "privatelink.database.windows.net",
-        "privatelink.azurestaticapps.net",
-        "privatelink.file.core.windows.net",
-        "privatelink.azuresynapse.net",
-        "privatelink.dev.azuresynapse.net",
-        "privatelink.sql.azuresynapse.net",
-        "privatelink.webpubsub.azure.com"
-      ]
+      private_link_private_dns_zones = {
+          "azure_app_service": {
+            "zone_name": "privatelink.azurewebsites.net"
+          },
+          "azure_automation": {
+            "zone_name": "privatelink.azure-automation.net"
+          },
+          "azure_event_grid": {
+            "zone_name": "privatelink.eventgrid.azure.net"
+          },
+          "azure_key_vault": {
+            "zone_name": "privatelink.vaultcore.azure.net"
+          },
+          "azure_log_analytics": {
+            "zone_name": "privatelink.oms.opinsights.azure.com"
+          },
+          "azure_log_analytics_data": {
+            "zone_name": "privatelink.ods.opinsights.azure.com"
+          },
+          "azure_service_hub": {
+            "zone_name": "privatelink.servicebus.windows.net"
+          },
+          "azure_storage_blob": {
+            "zone_name": "privatelink.blob.core.windows.net"
+          },
+          "azure_storage_queue": {
+            "zone_name": "privatelink.queue.core.windows.net"
+          },
+
+      }
       private_link_private_dns_zones_regex_filter = {
         enabled = true
       }
