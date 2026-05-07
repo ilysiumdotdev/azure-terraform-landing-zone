@@ -119,11 +119,6 @@ import {
 }
 
 import {
-    id = "/subscriptions/966e2f0f-5151-433c-932f-6222c5cde2ba/resourceGroups/rg-hub-dns-eastus2/providers/Microsoft.Network/privateDnsZones/privatelink.blob.core.windows.net/providers/Microsoft.Authorization/roleAssignments/0985d98b-76e5-5fac-98e8-f347497ec65e"
-    to = module.management_groups[0].azapi_resource.policy_role_assignments["0985d98b-76e5-5fac-98e8-f347497ec65e"]
-}
-
-import {
     id = "/providers/Microsoft.Management/managementGroups/platform/providers/Microsoft.Authorization/roleAssignments/ecb16890-74c3-5f99-8857-41686ad71f3b"
     to = module.management_groups[0].azapi_resource.policy_role_assignments["ecb16890-74c3-5f99-8857-41686ad71f3b"]
 }
@@ -141,11 +136,6 @@ import {
 import {
     id = "/providers/Microsoft.Management/managementGroups/landing_zones/providers/Microsoft.Authorization/roleAssignments/111e5ac9-f317-5275-837c-9036a5522cee"
     to = module.management_groups[0].azapi_resource.policy_role_assignments["111e5ac9-f317-5275-837c-9036a5522cee"]
-}
-
-import {
-    id = "/subscriptions/292e98d0-28a0-4d0d-ae8d-2b8fbefeb7dc/resourceGroups/rg-management-eastus2/providers/Microsoft.OperationalInsights/workspaces/law-management-eastus2/providers/Microsoft.Authorization/roleAssignments/d20386e3-76d7-5e82-b09b-b1cca79468da"
-    to = module.management_groups[0].azapi_resource.policy_role_assignments["d20386e3-76d7-5e82-b09b-b1cca79468da"]
 }
 
 import {
