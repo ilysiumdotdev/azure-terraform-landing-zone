@@ -44,11 +44,6 @@ import {
 }
 
 import {
-    id = "/subscriptions/966e2f0f-5151-433c-932f-6222c5cde2ba/resourceGroups/rg-hub-dns-eastus2/providers/Microsoft.Network/privateDnsZones/privatelink.oms.opinsights.azure.com/providers/Microsoft.Authorization/roleAssignments/c7a66a09-2428-5792-b6f5-c305206be33f"
-    to = module.management_groups[0].azapi_resource.policy_role_assignments["c7a66a09-2428-5792-b6f5-c305206be33f"]
-}
-
-import {
     id = "/providers/Microsoft.Management/managementGroups/platform/providers/Microsoft.Authorization/roleAssignments/bc8f6f5b-08af-5029-a528-91089bbfd7c2"
     to = module.management_groups[0].azapi_resource.policy_role_assignments["bc8f6f5b-08af-5029-a528-91089bbfd7c2"]
 }
