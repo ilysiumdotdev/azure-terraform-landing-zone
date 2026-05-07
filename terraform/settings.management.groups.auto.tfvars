@@ -74,6 +74,7 @@ management_group_settings = {
       }
     }
   }
+  
   /*
   # Example of how to add management group role assignments
   management_group_role_assignments = {
