@@ -121,36 +121,7 @@ hub_virtual_networks = {
     }
     private_dns_zones = {
       parent_id = "$${dns_resource_group_id}"
-      private_link_private_dns_zones = {
-          "azure_app_service": {
-            "zone_name": "privatelink.azurewebsites.net"
-          },
-          "azure_automation": {
-            "zone_name": "privatelink.azure-automation.net"
-          },
-          "azure_event_grid": {
-            "zone_name": "privatelink.eventgrid.azure.net"
-          },
-          "azure_key_vault": {
-            "zone_name": "privatelink.vaultcore.azure.net"
-          },
-          "azure_log_analytics": {
-            "zone_name": "privatelink.oms.opinsights.azure.com"
-          },
-          "azure_log_analytics_data": {
-            "zone_name": "privatelink.ods.opinsights.azure.com"
-          },
-          "azure_service_hub": {
-            "zone_name": "privatelink.servicebus.windows.net"
-          },
-          "azure_storage_blob": {
-            "zone_name": "privatelink.blob.core.windows.net"
-          },
-          "azure_storage_queue": {
-            "zone_name": "privatelink.queue.core.windows.net"
-          },
-
-      }
+      private_link_private_dns_zones = {}
       private_link_private_dns_zones_regex_filter = {
         enabled = false
       }
@@ -241,36 +212,7 @@ hub_virtual_networks = {
     private_dns_zones = {
       parent_id = "$${dns_resource_group_id}"
           # Private Link Excluded DNS zones
-      private_link_private_dns_zones = {
-          "azure_app_service": {
-            "zone_name": "privatelink.azurewebsites.net"
-          },
-          "azure_automation": {
-            "zone_name": "privatelink.azure-automation.net"
-          },
-          "azure_event_grid": {
-            "zone_name": "privatelink.eventgrid.azure.net"
-          },
-          "azure_key_vault": {
-            "zone_name": "privatelink.vaultcore.azure.net"
-          },
-          "azure_log_analytics": {
-            "zone_name": "privatelink.oms.opinsights.azure.com"
-          },
-          "azure_log_analytics_data": {
-            "zone_name": "privatelink.ods.opinsights.azure.com"
-          },
-          "azure_service_hub": {
-            "zone_name": "privatelink.servicebus.windows.net"
-          },
-          "azure_storage_blob": {
-            "zone_name": "privatelink.blob.core.windows.net"
-          },
-          "azure_storage_queue": {
-            "zone_name": "privatelink.queue.core.windows.net"
-          },
-
-      }
+      private_link_private_dns_zones = {}
       private_link_private_dns_zones_regex_filter = {
         enabled = true
       }
