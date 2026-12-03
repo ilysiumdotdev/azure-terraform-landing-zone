@@ -27,7 +27,7 @@ jobs:
 
     steps:
       - name: Checkout Code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
 
       - name: Terraform Init
         run: |
@@ -46,7 +46,7 @@ jobs:
           terraform show -json main.tfplan > tfplan.json
 
       - name: Upload Plan Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v4.6.2
         with:
           name: terraform-plan
           path: terraform/tfplan.json
