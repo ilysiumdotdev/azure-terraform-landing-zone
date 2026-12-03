@@ -12,7 +12,7 @@ jobs:
         environment: production
         runs-on: [ ubuntu-latest ]
         container:
-            image: docker.io/hashicorp/terraform:1.15
+            image: docker.io/hashicorp/terraform:1.15@sha256:fd5debae63188975d6febc6aa5bd1a982a588f55e4a4ddb7de28be923f250456
 
         permissions:
             id-token: write
