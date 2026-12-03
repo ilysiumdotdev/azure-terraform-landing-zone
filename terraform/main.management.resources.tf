@@ -1,6 +1,6 @@
 module "management_resources" {
   source  = "Azure/avm-ptn-alz-management/azurerm"
-  version = "0.9.0"
+  version = "0.10.0"
   count   = var.management_resources_enabled ? 1 : 0
   providers = {
     azurerm = azurerm.management
